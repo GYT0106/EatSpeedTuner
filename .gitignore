@@ -26,3 +26,7 @@ launch-stderr.log
 logs/
 verify/out/
 verify/*.txt
+
+# multi-version build scratch
+.multiver/
+
